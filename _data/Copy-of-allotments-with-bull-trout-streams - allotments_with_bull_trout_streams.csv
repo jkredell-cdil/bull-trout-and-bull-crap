@@ -1,0 +1,130 @@
+ALLOT_NO,ALLOT_NAME,GIS_ACRES,ADM_UNIT_C,num_bull_trout_streams,bull_trout_stream_names
+2010,Hawley Mountain,56150.51421,IDI01000,6,Badger Creek; Little Lost River; Sawmill Creek; Summit Creek; Warm Creek; Wet Creek
+14410,Hat Creek,22901.48719,IDI03000,4,Big Hat Creek; Cow Creek; Hat Creek; Salmon River
+6205,Grouse Creek,26303.5316,IDI04000,4,Basin Creek; Goose Creek; McNutt Creek; Trail Creek
+36242,Hard Creek,5208.302442,IDC02000,4,Boulder Creek; Hard Creek; Hazard Creek; Little Salmon River
+14411,Morgan Creek,71643.21369,IDI03000,4,Lick Creek; Morgan Creek; Salmon River; West Fork Morgan Creek
+5605,East Fork,21478.29595,IDI03000,3,Big Boulder Creek; East Fork Salmon River; Little Boulder Creek
+6209,Little Sawmill/South Hayden,25063.71901,IDI04000,3,Bear Valley Creek; Hayden Creek; Mill Creek
+4517,Upper Pahsimeroi,39522.1325,IDI03000,3,Burnt Creek; Mahogany Creek; Pahsimeroi River
+36281,John Day,2825.782005,IDC02000,3,East Fork John Day Creek; John Day Creek; South Fork John Day Creek
+14413,Little Morgan Creek,6502.690352,IDI03000,3,East Fork Morgan Creek; Morgan Creek; North Fork Morgan Creek
+346,Oxbow,24327.30285,IDB01000,3,Indian Creek; Snake River; Wildhorse River
+2014,Williams Creek,5057.060585,IDI01000,3,Little Lost River; Wet Creek; Williams Creek
+358,WBW,20872.59603,IDI01000,3,Little Lost River; Summit Creek; Wet Creek
+4515,Goldburg,10275.54057,IDI03000,2,Big Gulch; Ditch Creek
+6208,Roostercomb,4286.327887,IDI04000,2,Basin Creek; Hayden Creek
+2006,Uncle Ike Creek,34039.52136,IDI01000,2,Badger Creek; Little Lost River
+36261,Kirks Fork,1317.793538,IDC02000,2,American River; Kirks Fork American River
+4509,County Line,11167.72007,IDI03000,2,Big Creek; Pahsimeroi River
+6225,Leadore Hill,1548.808136,IDI04000,2,Big Timber Creek; Little Timber Creek
+6302,Leadore,799.4743578,IDI04000,2,Big Timber Creek; Little Timber Creek
+6224,Timber Creek,7364.370429,IDI04000,2,Big Timber Creek; Little Timber Creek
+6113,Bohannon Creek,6644.077431,IDI04000,2,Bohannon Creek; East Fork Bohannon Creek
+5612,Herd Creek,53097.79739,IDI03000,2,East Fork Salmon River; Herd Creek
+6317,Nez Perce,7494.030821,IDI04000,2,Deer Creek; Texas Creek
+14409,Allison Creek,12189.47929,IDI03000,2,Cow Creek; McKim Creek
+36203,Divide Creek,2301.744905,IDC02000,2,Dry Creek; Salmon River
+6304,Hawley Creek,7387.625597,IDI04000,2,Eighteenmile Creek; Hawley Creek
+5618,Spud Creek Ef,8427.755507,IDI03000,2,East Fork Salmon River; Salmon River
+6215,Everson Creek,164.8123621,IDI04000,2,Everson Creek; Stroud Creek
+4522,North Garden Creek,8961.299703,IDI03000,2,Garden Creek; Mill Creek
+14405,Iron/Lime Creek,17361.82508,IDI04000,2,Iron Creek; Salmon River
+6243,NEF 3,167.0956822,IDI04000,2,Lee Creek; Stroud Creek
+14406,Poison Creek,5850.134057,IDI04000,2,McKim Creek; Salmon River
+6102,Badger Springs,9907.802628,IDI04000,1,Carmen Creek
+4511,Big Creek,5341.392998,IDI03000,1,Big Creek
+36173,American River,483.7802919,IDC02000,1,American River
+36233,Whiskey Creek,3027.091745,IDC02000,1,American River
+6114,Wimpey Coal Mine,4831.987876,IDI04000,1,Bohannon Creek
+898,Sheep Creek SE,91221.11343,IDB02000,1,Bruneau River
+14415,Eddy Creek,1750.009751,IDI03000,1,Challis Creek
+4520,Dry Creek,15425.88599,IDI03000,1,Burnt Creek
+4514,Pines-Elkhorn,19810.91923,IDI03000,1,Burnt Creek
+4519,Burnt Creek,4950.169006,IDI03000,1,Burnt Creek
+1077,Diamond A Taylor Pocket,16345.84703,IDT01000,1,Cougar Creek
+1102,Blackrock Pocket,13100.85883,IDT01000,1,Cougar Creek
+1021,Diamond A,119786.7725,IDT01000,1,Cougar Creek
+36196,Similar,378.8969463,IDC02000,1,Clearwater River
+36158,Big Creek,427.3417687,IDC02000,1,Clearwater River
+36235,North Pardee,605.0819148,IDC02000,1,Clearwater River
+36234,Big Meadow,241.1603064,IDC02000,1,Elk Creek
+438,Little Island,1850.149159,IDT01000,1,Dave Creek
+4513,Bear Creek,10476.22932,IDI03000,1,Ditch Creek
+6306,Tex Creek,2730.270072,IDI04000,1,Eighteenmile Creek
+6307,Powderhorn,36306.43833,IDI04000,1,Eighteenmile Creek
+6308,Chamberlain Creek,19675.33114,IDI04000,1,Eighteenmile Creek
+6309,Center Ridge,16671.1343,IDI04000,1,Eighteenmile Creek
+14407,Cabin Creek,10840.27795,IDI04000,1,Hat Creek
+6248,South Gulch,2572.716549,IDI04000,1,Hat Creek
+4516,Donkey Hills,21067.94934,IDI03000,1,Pahsimeroi River
+4518,Rock Creek,1841.837319,IDI03000,1,Pahsimeroi River
+4507,Grouse Creek,37721.58605,IDI03000,1,Pahsimeroi River
+5621,Pine Creek,5319.581602,IDI03000,1,East Fork Salmon River
+5624,Split Hoof,8490.242888,IDI03000,1,East Fork Salmon River
+5611,Road Creek,10205.53956,IDI03000,1,East Fork Salmon River
+6110,Geertson Creek,12006.79447,IDI04000,1,Geertson Creek
+36198,Scully Creek,963.91759,IDC02000,1,Getta Creek
+14414,Highway,1327.326317,IDI03000,1,Morgan Creek
+6303,Leadville,7429.280207,IDI04000,1,Hawley Creek
+6109,Kirtley Creek,7868.3166,IDI04000,1,Kirtley Creek
+36110,Bear Gulch,1265.851525,IDC02000,1,Slate Creek
+36284,Marshall Mountain,4213.266776,IDC02000,1,Lake Creek
+6126,Lake Creek,2318.263988,IDI04000,1,Lake Creek
+431,Two Dot,5599.55189,IDI04000,1,Lee Creek
+6226,Sandy Creek,4401.065474,IDI04000,1,Kenney Creek
+6227,Kenney Creek,876.2249721,IDI04000,1,Kenney Creek
+6228,Rattlesnake,2351.391623,IDI04000,1,Kenney Creek
+357,Scott,86.62571981,IDI01000,1,Little Lost River
+2004,Cedarville,35385.16246,IDI01000,1,Little Lost River
+2002,Jumpoff,14990.31211,IDI01000,1,Little Lost River
+6239,Little Eightmile,2939.538396,IDI04000,1,Little Eightmile Creek
+36167,McIntire,625.0383033,IDC02000,1,Lolo Creek
+36271,Goat Ridge,677.2324444,IDC02000,1,Lolo Creek
+36142,Yanks Creek,37.17069376,IDC02000,1,Lolo Creek
+36143,Incendiary Creek,138.1404054,IDC02000,1,Lolo Creek
+36214,Schmidt Creek,359.9336057,IDC02000,1,Lolo Creek
+36151,Lacy Meadows,804.6164764,IDC02000,1,Lolo Creek
+36157,Paul,172.6541797,IDC02000,1,Lolo Creek
+36298,Lower Lolo Creek,472.1920632,IDC02000,1,Lolo Creek
+36245,Trail Creek,2481.361073,IDC02000,1,Little Salmon River
+116,Patterson & Goodwin,4181.938973,IDB01000,1,Middle Fork Payette River
+5615,Challis Creek,3938.83333,IDI03000,1,Mill Creek
+6210,Mill Creek,292.7145329,IDI04000,1,Mill Creek
+6211,Walters,1370.769734,IDI04000,1,Mill Creek
+4503,Falls Creek,13467.13065,IDI03000,1,Morse Creek
+360,Muleshoe,29400.42533,IDI04000,1,Pattee Creek
+5617,Pennal Gulch,4020.452072,IDI03000,1,Salmon River
+5622,Sullivan Creek,3544.305247,IDI03000,1,Salmon River
+4523,Salmon River,7460.619878,IDI03000,1,Salmon River
+5606,Bayhorse,10502.01378,IDI03000,1,Salmon River
+5601,Round Valley,6437.965983,IDI03000,1,Salmon River
+14401,Camp Creek,3802.539661,IDI04000,1,Salmon River
+36161,Whitehouse Bar,652.0566111,IDC02000,1,Salmon River
+36118,Oxbow,1036.861142,IDC02000,1,Salmon River
+36257,Sherwin Creek,394.9911426,IDC02000,1,Salmon River
+36191,China Creek,262.5490562,IDC02000,1,Salmon River
+36123,Mahoney Creek,695.731042,IDC02000,1,Salmon River
+36195,Rattlesnake Ridge,8613.658549,IDC02000,1,Salmon River
+36129,Wildcat Creek,1783.816264,IDC02000,1,Salmon River
+36260,Wickiup Creek,1873.68086,IDC02000,1,Salmon River
+36135,Round Springs Creek,656.9330352,IDC02000,1,Salmon River
+36138,Butcher Bar,357.0474342,IDC02000,1,Salmon River
+36144,Basin,979.5367973,IDC02000,1,Salmon River
+36208,Rice Creek Bridge,87.38351032,IDC02000,1,Salmon River
+36103,Hammer Creek,32.80156227,IDC02000,1,Salmon River
+5604,Saturday Mountain,8373.82879,IDI03000,1,Squaw Creek
+36125,Blacktail Butte,71.66819741,IDC02000,1,South Fork Clearwater River
+36244,Sugarloaf,306.3998839,IDC02000,1,South Fork Clearwater River
+64,Canaday Individual,650.6663904,IDB01000,1,South Fork Payette River
+3,Jerusalem,26408.94285,IDB01000,1,South Fork Payette River
+1195,Hammett Livestock Company,4670.247844,IDB01000,1,South Fork Boise River
+4521,Summit Creek,21437.90683,IDI03000,1,Summit Creek
+2007,Summit,3117.809512,IDI01000,1,Summit Creek
+5619,Thompson Creek,4031.643757,IDI03000,1,Thompson Creek
+4502,Spud Creek Pah,6401.831236,IDI03000,1,Tater Creek
+99,Emery Individual,2044.857869,IDB01000,1,Wildhorse River
+100,Wma,24649.7668,IDB01000,1,Wildhorse River
+2011,Corral Creek,20475.04098,IDI01000,1,Wet Creek
+6117,Perreau Creek,2137.669448,IDI04000,1,Williams Creek
+6124,Williams Creek,2824.147782,IDI04000,1,Williams Creek
